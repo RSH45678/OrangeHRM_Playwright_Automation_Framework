@@ -1,0 +1,41 @@
+{
+    "login": {
+        "invalidUser": "InvalidUser",
+        "invalidPass": "wrongpassword",
+        "sqlInjection": "' OR '1'='1",
+        "xssPayload": "<script>alert(1)</script>",
+        "upperUser": "ADMIN",
+        "upperPass": "ADMIN123",
+        "CheckMaskPassword": "TestPassword123"
+    },
+    "leave": {
+        "newLeaveType": "Paternity Leave",
+        "duplicateLeaveType": "Annual Leave",
+        "holidayName": "Independence Day",
+        "holidayDate": "2026-08-15",
+        "employeeName": "John David Doe",
+        "entitlementDays": "15.00",
+        "invalidEntitlement": "-5",
+        "applyLeave": {
+            "leaveType": "CAN - Bereavement",
+            "fromDate": "2026-12-10",
+            "toDate": "2026-12-15",
+            "invalidToDate": "2026-12-05",
+            "comment": "Automated test leave request"
+        },
+        "bulkLocation": "New York Sales Office",
+        "leaveType": "CAN - Bereavement",
+        "bulkEntitlementDays": "10"
+    },
+    "buzz": {
+        "postText": "Automated Playwright Buzz Post",
+        "editedPostText": "Edited Playwright Buzz Post",
+        "commentText": "Great update!",
+        "emptyPostText": "",
+        "sortFilters": [
+            "Most Recent Posts",
+            "Most Liked Posts",
+            "Most Commented Posts"
+        ]
+    }
+}

@@ -1,0 +1,105 @@
+2026-12-30 21:42:48 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:42:54 [INFO]: Entering 'Admin' into: Username
+2026-12-30 21:42:56 [INFO]: Entering 'admin123' into: Password
+2026-12-30 21:43:04 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:43:10 [INFO]: Entering 'Admin' into: Username
+2026-12-30 21:43:12 [INFO]: Entering 'admin123' into: Password
+2026-12-30 21:43:18 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:43:24 [INFO]: Entering 'ess.user' into: Username
+2026-12-30 21:43:26 [INFO]: Entering 'User@123' into: Password
+2026-12-30 21:43:31 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:43:38 [INFO]: Entering 'InvalidUser' into: Username
+2026-12-30 21:43:40 [INFO]: Entering 'admin123' into: Password
+2026-12-30 21:43:45 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:43:51 [INFO]: Entering 'Admin' into: Username
+2026-12-30 21:43:53 [INFO]: Entering 'wrongpassword' into: Password
+2026-12-30 21:43:57 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:44:03 [INFO]: Entering '' into: Username
+2026-12-30 21:44:05 [INFO]: Entering '' into: Password
+2026-12-30 21:44:09 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:44:15 [INFO]: Entering 'Admin' into: Username
+2026-12-30 21:44:17 [INFO]: Entering '' into: Password
+2026-12-30 21:44:21 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:44:28 [INFO]: Entering '' into: Username
+2026-12-30 21:44:30 [INFO]: Entering 'admin123' into: Password
+2026-12-30 21:44:34 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:44:42 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:44:49 [INFO]: Entering 'ADMIN' into: Username
+2026-12-30 21:44:51 [INFO]: Entering 'ADMIN123' into: Password
+2026-12-30 21:44:55 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:45:01 [INFO]: Entering '' OR '1'='1' into: Username
+2026-12-30 21:45:03 [INFO]: Entering '' OR '1'='1' into: Password
+2026-12-30 21:45:08 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:45:14 [INFO]: Entering '<script>alert(1)</script>' into: Username
+2026-12-30 21:45:16 [INFO]: Entering 'test' into: Password
+2026-12-30 21:45:20 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:45:29 [INFO]: Entering 'Admin' into: Username
+2026-12-30 21:45:33 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:45:41 [INFO]: Entering '' into: Username
+2026-12-30 21:45:45 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:45:57 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:46:02 [INFO]: Entering 'Admin' into: Username
+2026-12-30 21:46:04 [INFO]: Entering 'admin123' into: Password
+2026-12-30 21:46:23 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:46:30 [INFO]: Entering 'disabled.user' into: Username
+2026-12-30 21:46:32 [INFO]: Entering 'User@123' into: Password
+2026-12-30 21:46:36 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:47:02 [INFO]: Entering 'Automated Playwright Buzz Post' into: Buzz Post Input
+2026-12-30 21:47:06 [INFO]: Verified toast message containing: Successfully
+2026-12-30 21:47:43 [INFO]: Entering 'Great update!' into: Write your comment
+2026-12-30 21:48:05 [INFO]: Verified toast message containing: Successfully Updated
+2026-12-30 21:48:20 [INFO]: Verified toast message containing: Successfully Deleted
+2026-12-30 21:48:35 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:48:41 [INFO]: Verified Dashboard heading and widgets are visible
+2026-12-30 21:48:42 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:48:48 [INFO]: Verified Time at Work widget: punch status, today duration, and weekly bar chart
+2026-12-30 21:48:49 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:48:55 [INFO]: Clicking stopwatch/punch icon in Time at Work widget
+2026-12-30 21:48:58 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:49:06 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:49:14 [INFO]: Clicking Pending Self Review item in My Actions widget
+2026-12-30 21:49:18 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:49:26 [INFO]: Clicking Quick Launch shortcut: Assign Leave
+2026-12-30 21:49:29 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:49:31 [INFO]: Clicking Quick Launch shortcut: Leave List
+2026-12-30 21:49:34 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:49:36 [INFO]: Clicking Quick Launch shortcut: Timesheets
+2026-12-30 21:49:39 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:49:42 [INFO]: Clicking Quick Launch shortcut: Apply Leave
+2026-12-30 21:49:44 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:49:47 [INFO]: Clicking Quick Launch shortcut: My Leave
+2026-12-30 21:49:49 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:49:52 [INFO]: Clicking Quick Launch shortcut: My Timesheet
+2026-12-30 21:49:54 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:49:57 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:50:03 [INFO]: Clicking first Buzz post header to open Buzz feed
+2026-12-30 21:50:06 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:50:11 [INFO]: Verified "No Employees are on Leave Today"
+2026-12-30 21:50:12 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:50:24 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:50:37 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:50:49 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:51:05 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:51:13 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:51:15 [INFO]: Entering 'ess.user' into: Username
+2026-12-30 21:51:17 [INFO]: Entering 'User@123' into: Password
+2026-12-30 21:51:22 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:51:30 [INFO]: Entering 'Admin' into: Username
+2026-12-30 21:51:32 [INFO]: Entering 'admin123' into: Password
+2026-12-30 21:52:27 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com
+2026-12-30 21:52:29 [INFO]: Entering 'ess.user' into: Username
+2026-12-30 21:52:31 [INFO]: Entering 'User@123' into: Password
+2026-12-30 21:52:36 [INFO]: Navigating to OrangeHRM Dashboard
+2026-12-30 21:53:33 [INFO]: Selecting dropdown option: QA Engineer
+2026-12-30 21:53:37 [INFO]: Selecting dropdown option: HQ
+2026-12-30 21:54:58 [INFO]: Entering 'Annual Leave' into: 
+2026-12-30 21:55:13 [INFO]: Entering 'John David Doe' into: Employee Name
+2026-12-30 21:55:17 [INFO]: Selecting dropdown option: CAN - Bereavement
+2026-12-30 21:55:21 [INFO]: Entering '15.00' into: Entitlement
+2026-12-30 21:55:27 [INFO]: Verified toast message containing: Successfully Saved
+2026-12-30 21:55:43 [INFO]: Selecting dropdown option: New York Sales Office
+2026-12-30 21:55:47 [INFO]: Selecting dropdown option: CAN - Bereavement
+2026-12-30 21:55:51 [INFO]: Entering '10' into: Entitlement
+2026-12-30 21:55:58 [INFO]: Verified toast message containing: Entitlement added to 2 employee
+2026-12-30 21:56:11 [INFO]: Entering '-5' into: Entitlement
+2026-12-30 21:56:29 [INFO]: Entering 'abc' into: Entitlement
