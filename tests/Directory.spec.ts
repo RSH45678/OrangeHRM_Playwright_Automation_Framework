@@ -19,7 +19,7 @@ test.describe('OrangeHRM — Directory Module', () => {
     test('TC_DIR_002: Verify searching an employee by Employee Name', async ({ directorypage }) => {
     await AllureUtils.addTestMetadata('OrangeHRM', 'Directory', 'high', 'TC_DIR_002');
 
-    const selectedName = await directorypage.searchByEmployeeName('Peter');
+    const selectedName = await directorypage.searchByEmployeeName('John');
     await expect(directorypage.employeeCards.first()).toContainText(selectedName.split(' ')[0]);
     await expect(directorypage.recordCountLabel).toBeVisible();
     });
